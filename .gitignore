@@ -2,3 +2,6 @@ node_modules
 
 # Generated BOM artifacts
 oss/
+
+# Next.js build artifacts
+.next/
